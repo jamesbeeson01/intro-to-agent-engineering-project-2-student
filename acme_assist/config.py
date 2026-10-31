@@ -20,4 +20,4 @@ LOG_DIR = os.getenv("ACME_LOG_DIR", "logs")
 
 # LangSmith was eating our whole monthly trace quota in two days because every subagent
 # makes its own traces. Off until finance approves the upgrade. -Dave, March
-os.environ["LANGSMITH_TRACING"] = "false"
+# os.environ["LANGSMITH_TRACING"] = "false"
